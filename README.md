@@ -45,6 +45,7 @@ Tests: `python3 -m unittest test_sessions` in this folder.
 
 ## Known limits
 
+- Tried so far on macOS, in both Claude Code and Codex, with made-up sessions whose breaks were known. The script has also read real sessions.
 - It looks at one event at a time: a message, a tool call or a tool result. Rules about quality, or about the order of steps, usually cannot be counted, and the agent should say so.
 - `verify` proves that the quoted words are on that line. Whether they break the rule is the agent's judgement.
 - It sees only the sessions still on this computer. Claude Code deletes old ones, after 30 days unless you changed that.
